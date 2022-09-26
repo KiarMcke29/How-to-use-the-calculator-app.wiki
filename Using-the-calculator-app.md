@@ -1,4 +1,4 @@
-# Using the calculator app
+
 ## What is the calculator app used for?
 The calculator app is normally used to solve quick math questions and can be used in multiple situations. For example:
 * Homework
